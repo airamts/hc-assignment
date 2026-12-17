@@ -3,7 +3,7 @@
 An interactive dashboard developed using **Python and Streamlit** to analyze Adira Finance's workforce productivity and benchmark its performance against selected multifinance companies.
 
 ### Dashboard Access
-[**Open Productivity Dashboard**]([PASTE-STREAMLIT-LINK-HERE](https://hc-assignment-c5gn7khldagqt86u7vaw8c.streamlit.app/))
+[**Open Productivity Dashboard**](https://hc-assignment-c5gn7khldagqt86u7vaw8c.streamlit.app/)
 
 ### Key Features
 - **Executive Summary:** Overview of key productivity insights and management recommendations.
